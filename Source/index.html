@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Solar System Simulator</title>
+    <style>
+        body {
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            justify-content: center;
+            background-color: lightgrey;
+        }
+
+        canvas {
+            border: 5px solid black;
+            align-self: center;
+            justify-content: space-between;
+            background-color: white;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1 style="align-self: center; font-family: gar;">Solar System Simulator</h1>
+    <canvas id="gl-canvas" width="600" height="400"></canvas>
+
+    <h2 style="align-self: center; font-family: gar;">Controls</h2>
+    <div style="align-self: center; font-family: gar; font-size: 14px;">
+        T - Toggle Top View </br>
+        O - Toggle 3D View </br>
+        A - Show Axes </br>
+        
+    </div>
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+</body>
+</html>
