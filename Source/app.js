@@ -1,5 +1,3 @@
-import * as THREE from 'three';
-
 let gl, canvas, program;
 
 const MODES = {
@@ -17,14 +15,23 @@ let currentAxisDisplay = AXISDISPLAY.ALL;
 
 let vertices = [];
 let centres = [];
-let objects = [];
+let orbits = [];
 
-class Object {
-    constructor()
+class Planet {
+    constructor(vertices, normals, textures, faces, specExp, diffColour, specColour, 
+        emmissionColour, opaque, rotateSpeed)
+    {
+        
+    }
 }
 
 class Orbit {
-    constructor(radius, ) {
+    constructor(star, radius, planet, revolveSpeed) {
+        this.star = star;
         this.radius = radius;
+        this.planet = planet;
+        this.revolveSpeed = revolveSpeed;
     }
+
+
 }
