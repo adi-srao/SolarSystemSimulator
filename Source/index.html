@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="overflow-y: auto;">
 <head>
     <title>Solar System Simulator</title>
     <style>
@@ -22,18 +22,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
+
 <body>
     <h1 style="align-self: center; font-family: gar;">Solar System Simulator</h1>
-    <canvas id="gl-canvas" width="820" height="500"></canvas>
+    <canvas id="gl-canvas" width="1230" height="750"></canvas>
 
     <h2 style="align-self: center; font-family: gar;">Controls</h2>
     <div style="align-self: center; font-family: gar; font-size: 14px;">
-        T - Toggle Top View </br>
-        P - Toggle Perspective View </br>
-        A - Show Axes </br>
-        
+        <pre style="align-self: center; font-family: gar; font-size: 14px;">
+        <strong>View Modes:</strong><br/>
+            O - Toggle Top View<br/>
+            P - Toggle Perspective View<br/>
+            A - Show/Hide Axes<br/>
+        <br/>
+        <strong>Object Selection (Top View only):</strong><br/>
+            Click on planet to select<br/>
+        <br/>
+        <strong>Planet Control (when selected):</strong><br/>
+            U - Pause/Unpause planet motion<br/>
+            I - Increase revolution speed<br/>
+            D - Decrease revolution speed<br/>
+        <br/>
+        <strong>When Paused:</strong><br/>
+            S - Make planet smaller<br/>
+            L - Make planet larger<br/>
+            X - Rotate about X-axis<br/>
+            Y - Rotate about Y-axis<br/>
+            Z - Rotate about Z-axis<br/>
+        <br/>
+            + - Add new planet<br/>
+            - - Delete selected planet (min 3)<br/>
+        <br/>
+        <strong>Camera (3D View only):</strong><br/>
+            Mouse drag - Rotate camera around origin<br/>
+            Mouse scroll - Zoom in/out<br/>
+        </pre>
     </div>
-    <script src="app.js"></script>
+    
+    <script src="gl-matrix-min.js"></script>    
     <script src="utils.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
